@@ -1,6 +1,6 @@
 # Justice for Jie Cai Liang — Petition Links
 
-为梁杰才发声——请愿链接汇总（中英文一键切换）。
+为梁杰财发声——请愿链接汇总（中英文一键切换）。
 
 A one-page bilingual (Chinese / English) collection of petition links related to Jie Cai Liang. Signing is free; this page does not solicit donations.
 

@@ -1,16 +1,16 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Petition links for Jie Cai Liang. 为梁杰才发声——请愿链接汇总。">
+  <meta name="description" content="Petition links for Jie Cai Liang. 为梁杰财发声——请愿链接汇总。">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="为梁杰才发声｜请愿链接汇总 · Justice for Jie Cai Liang">
+  <meta property="og:title" content="为梁杰财发声｜请愿链接汇总 · Justice for Jie Cai Liang">
   <meta property="og:description" content="8 项请愿一页汇总，点开就能签，签名免费，不要捐款。12 月 14 日开庭。Petition links — tap to sign, signing is free.">
   <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="为梁杰才发声｜请愿链接汇总 · Justice for Jie Cai Liang">
+  <meta name="twitter:title" content="为梁杰财发声｜请愿链接汇总 · Justice for Jie Cai Liang">
   <meta name="twitter:description" content="8 项请愿一页汇总，点开就能签，签名免费，不要捐款。">
-  <title>为梁杰才发声｜请愿链接汇总</title>
+  <title>Speak Up for Jie Cai Liang | Petition Links</title>
   <style>
     :root {
       color-scheme: light;
@@ -242,14 +242,14 @@
   <main class="wrap">
     <div class="topbar">
       <div class="lang-switch" role="group" aria-label="Language / 语言">
-        <button type="button" data-lang-button="zh" aria-pressed="true">中文</button>
-        <button type="button" data-lang-button="en" aria-pressed="false">English</button>
+        <button type="button" data-lang-button="zh" aria-pressed="false">中文</button>
+        <button type="button" data-lang-button="en" aria-pressed="true">English</button>
       </div>
     </div>
 
     <section class="hero">
       <p class="eyebrow" data-i18n="eyebrow">Justice for Jie Cai Liang</p>
-      <h1 data-i18n="title">为梁杰才发声</h1>
+      <h1 data-i18n="title">为梁杰财发声</h1>
       <p class="subtitle" data-i18n="subtitle">请愿链接汇总</p>
       <p class="notice" data-i18n="notice">点开就能签 · 签名免费 · 不要捐款</p>
       <p class="intro" data-i18n="intro">12 月 14 日开庭。以下请愿都在征集签名，请帮忙签、帮忙转。</p>
@@ -348,9 +348,9 @@
   <script>
     const translations = {
       zh: {
-        pageTitle: "为梁杰才发声｜请愿链接汇总",
+        pageTitle: "为梁杰财发声｜请愿链接汇总",
         eyebrow: "Justice for Jie Cai Liang",
-        title: "为梁杰才发声",
+        title: "为梁杰财发声",
         subtitle: "请愿链接汇总",
         notice: "点开就能签 · 签名免费 · 不要捐款",
         intro: "12 月 14 日开庭。以下请愿都在征集签名，请帮忙签、帮忙转。",
@@ -377,7 +377,7 @@
         contactText: "写给布鲁克林检察官办公室：",
         footer: "本页只汇总请愿链接，不募捐；签名本身免费。",
         copied: "链接已复制",
-        shareTitle: "为梁杰才发声——请愿链接汇总",
+        shareTitle: "为梁杰财发声——请愿链接汇总",
         shareText: "点开就能签，签名免费，不要捐款。请帮忙签、帮忙转。"
       },
       en: {
@@ -415,11 +415,11 @@
       }
     };
 
-    let currentLang = "zh";
+    let currentLang = "en";
     const toast = document.getElementById("toast");
 
     function setLanguage(lang) {
-      currentLang = translations[lang] ? lang : "zh";
+      currentLang = translations[lang] ? lang : "en";
       document.documentElement.lang = currentLang === "zh" ? "zh-CN" : "en";
       document.title = translations[currentLang].pageTitle;
       document.querySelectorAll("[data-i18n]").forEach((element) => {
@@ -445,7 +445,7 @@
 
     const initialLang = new URLSearchParams(window.location.search).get("lang")
       || (() => { try { return localStorage.getItem("petition-page-language"); } catch (_) { return null; } })()
-      || "zh";
+      || "en";
     setLanguage(initialLang);
 
     document.getElementById("shareButton").addEventListener("click", async () => {
