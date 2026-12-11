@@ -1,0 +1,470 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Petition links for Jie Cai Liang. 为梁杰才发声——请愿链接汇总。">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="为梁杰才发声｜请愿链接汇总 · Justice for Jie Cai Liang">
+  <meta property="og:description" content="8 项请愿一页汇总，点开就能签，签名免费，不要捐款。12 月 14 日开庭。Petition links — tap to sign, signing is free.">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="为梁杰才发声｜请愿链接汇总 · Justice for Jie Cai Liang">
+  <meta name="twitter:description" content="8 项请愿一页汇总，点开就能签，签名免费，不要捐款。">
+  <title>为梁杰才发声｜请愿链接汇总</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f6f3ee;
+      --surface: #ffffff;
+      --text: #1d1a16;
+      --muted: #655d52;
+      --line: #e3d9cc;
+      --accent: #9b2226;
+      --accent-dark: #74171b;
+      --accent-soft: #f7e8e4;
+      --gold: #b7791f;
+      --shadow: 0 14px 36px rgba(54, 39, 24, .10);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background:
+        radial-gradient(circle at top left, rgba(183, 121, 31, .14), transparent 34rem),
+        var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+      line-height: 1.6;
+    }
+    a { color: inherit; }
+    .wrap {
+      width: min(880px, calc(100% - 32px));
+      margin: 0 auto;
+      padding: 28px 0 52px;
+    }
+    .topbar {
+      display: flex;
+      justify-content: flex-end;
+      margin-bottom: 18px;
+    }
+    .lang-switch {
+      display: inline-flex;
+      gap: 4px;
+      padding: 4px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      background: rgba(255,255,255,.82);
+      box-shadow: 0 6px 18px rgba(54, 39, 24, .07);
+    }
+    .lang-switch button {
+      appearance: none;
+      border: 0;
+      border-radius: 999px;
+      padding: 8px 16px;
+      background: transparent;
+      color: var(--muted);
+      font: inherit;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .lang-switch button[aria-pressed="true"] {
+      background: var(--accent);
+      color: #fff;
+    }
+    .hero {
+      padding: clamp(30px, 6vw, 58px);
+      border: 1px solid var(--line);
+      border-radius: 28px;
+      background: linear-gradient(145deg, #fffdf9, #fff5ec);
+      box-shadow: var(--shadow);
+      text-align: center;
+    }
+    .eyebrow {
+      margin: 0 0 12px;
+      color: var(--accent);
+      font-size: .92rem;
+      font-weight: 800;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+    }
+    h1 {
+      margin: 0;
+      font-size: clamp(2.15rem, 7vw, 4.4rem);
+      line-height: 1.12;
+      letter-spacing: -.035em;
+    }
+    .subtitle {
+      margin: 14px 0 0;
+      font-size: clamp(1.2rem, 3.5vw, 1.65rem);
+      font-weight: 750;
+    }
+    .notice {
+      display: inline-block;
+      margin: 24px 0 0;
+      padding: 9px 16px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent-dark);
+      font-weight: 800;
+    }
+    .intro {
+      max-width: 680px;
+      margin: 24px auto 0;
+      color: var(--muted);
+      font-size: 1.08rem;
+    }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+      margin-top: 28px;
+    }
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 46px;
+      padding: 11px 20px;
+      border: 1px solid var(--accent);
+      border-radius: 999px;
+      background: var(--accent);
+      color: #fff;
+      font-weight: 800;
+      text-decoration: none;
+      transition: transform .16s ease, background .16s ease;
+    }
+    .button:hover { background: var(--accent-dark); transform: translateY(-1px); }
+    .button.secondary {
+      background: transparent;
+      color: var(--accent-dark);
+    }
+    .button.secondary:hover { background: var(--accent-soft); }
+    .section-title {
+      margin: 42px 0 16px;
+      font-size: 1.45rem;
+      line-height: 1.3;
+    }
+    .petitions {
+      display: grid;
+      gap: 14px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      counter-reset: petition;
+    }
+    .petition {
+      display: grid;
+      grid-template-columns: 48px 1fr auto;
+      gap: 16px;
+      align-items: center;
+      padding: 20px;
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      background: var(--surface);
+      box-shadow: 0 8px 24px rgba(54, 39, 24, .06);
+    }
+    .number {
+      display: grid;
+      place-items: center;
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: var(--accent-soft);
+      color: var(--accent-dark);
+      font-size: 1.05rem;
+      font-weight: 900;
+    }
+    .petition h3 {
+      margin: 0;
+      font-size: 1.08rem;
+      line-height: 1.45;
+    }
+    .petition p {
+      margin: 5px 0 0;
+      color: var(--muted);
+      font-size: .95rem;
+    }
+    .sign {
+      white-space: nowrap;
+    }
+    .contact {
+      margin-top: 22px;
+      padding: 26px;
+      border: 1px solid var(--line);
+      border-radius: 22px;
+      background: #fffdf9;
+      text-align: center;
+    }
+    .contact h2 { margin: 0 0 8px; font-size: 1.35rem; }
+    .contact p { margin: 0 0 18px; color: var(--muted); }
+    .email {
+      overflow-wrap: anywhere;
+      font-weight: 850;
+    }
+    footer {
+      margin-top: 30px;
+      color: var(--muted);
+      font-size: .94rem;
+      text-align: center;
+    }
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: 24px;
+      transform: translate(-50%, 16px);
+      padding: 10px 16px;
+      border-radius: 999px;
+      background: #241f1a;
+      color: #fff;
+      font-weight: 700;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity .2s ease, transform .2s ease;
+    }
+    .toast.show { opacity: 1; transform: translate(-50%, 0); }
+    @media (max-width: 640px) {
+      .wrap { width: min(100% - 24px, 880px); padding-top: 16px; }
+      .hero { border-radius: 22px; }
+      .petition {
+        grid-template-columns: 42px 1fr;
+        padding: 18px;
+      }
+      .number { width: 40px; height: 40px; }
+      .sign {
+        grid-column: 2;
+        justify-self: start;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="topbar">
+      <div class="lang-switch" role="group" aria-label="Language / 语言">
+        <button type="button" data-lang-button="zh" aria-pressed="true">中文</button>
+        <button type="button" data-lang-button="en" aria-pressed="false">English</button>
+      </div>
+    </div>
+
+    <section class="hero">
+      <p class="eyebrow" data-i18n="eyebrow">Justice for Jie Cai Liang</p>
+      <h1 data-i18n="title">为梁杰才发声</h1>
+      <p class="subtitle" data-i18n="subtitle">请愿链接汇总</p>
+      <p class="notice" data-i18n="notice">点开就能签 · 签名免费 · 不要捐款</p>
+      <p class="intro" data-i18n="intro">12 月 14 日开庭。以下请愿都在征集签名，请帮忙签、帮忙转。</p>
+      <div class="actions">
+        <a class="button" href="#petitions" data-i18n="viewPetitions">查看全部请愿</a>
+        <button class="button secondary" type="button" id="shareButton" data-i18n="share">分享这一页</button>
+      </div>
+    </section>
+
+    <h2 class="section-title" id="petitions" data-i18n="petitionHeading">请愿链接</h2>
+    <ol class="petitions">
+      <li class="petition">
+        <span class="number">1</span>
+        <div>
+          <h3 data-i18n="p1Title">总请愿 ENOUGH IS ENOUGH</h3>
+          <p data-i18n="p1Text">彻查种族动机、改革少年司法、举行公开听证。</p>
+        </div>
+        <a class="button sign" target="_blank" rel="noopener noreferrer" href="https://www.change.org/p/enough-is-enough-justice-for-jie-cai-liang-stop-the-violence-against-asian-americans" data-i18n="sign">去签名</a>
+      </li>
+
+      <li class="petition">
+        <span class="number">2</span>
+        <div>
+          <h3 data-i18n="p2Title">三名施暴者全部追责</h3>
+          <p>Demand justice for Liang Jie Chai — hold all three accountable.</p>
+        </div>
+        <a class="button sign" target="_blank" rel="noopener noreferrer" href="https://www.change.org/p/demand-justice-for-liang-jie-chai-hold-all-three-accountable" data-i18n="sign">去签名</a>
+      </li>
+
+      <li class="petition">
+        <span class="number">3</span>
+        <div>
+          <h3 data-i18n="p3Title">要求独立审查并更换主审法官 Walker</h3>
+          <p data-i18n="p3Text">要求对案件处理进行独立审查，并依法更换主审法官。</p>
+        </div>
+        <a class="button sign" target="_blank" rel="noopener noreferrer" href="https://www.change.org/p/justice-for-jie-cai-liang-request-a-different-presiding-judge" data-i18n="sign">去签名</a>
+      </li>
+
+      <li class="petition">
+        <span class="number">4</span>
+        <div>
+          <h3 data-i18n="p4Title">律师发起：要求撤换或处分 Walker 法官</h3>
+          <p data-i18n="p4Text">向纽约州法官行为委员会提出要求。</p>
+        </div>
+        <a class="button sign" target="_blank" rel="noopener noreferrer" href="https://www.change.org/p/remove-justice-craig-walker-for-insensitive-comments-in-the-murder-of-chinese-chef-jacky" data-i18n="sign">去签名</a>
+      </li>
+
+      <li class="petition">
+        <span class="number">5</span>
+        <div>
+          <h3 data-i18n="p5Title">要求美国司法部（DOJ）介入此案</h3>
+          <p data-i18n="p5Text">呼吁联邦司法部门关注并介入。</p>
+        </div>
+        <a class="button sign" target="_blank" rel="noopener noreferrer" href="https://www.change.org/p/urge-doj-to-pursue-justice-for-jackie-liang-s-murder" data-i18n="sign">去签名</a>
+      </li>
+
+      <li class="petition">
+        <span class="number">6</span>
+        <div>
+          <h3 data-i18n="p6Title">要求修法</h3>
+          <p data-i18n="p6Text">暴力重罪的未成年人按成人起诉。</p>
+        </div>
+        <a class="button sign" target="_blank" rel="noopener noreferrer" href="https://www.change.org/p/change-the-law-to-charge-minors-as-adults-for-violent-crimes" data-i18n="sign">去签名</a>
+      </li>
+
+      <li class="petition">
+        <span class="number">7</span>
+        <div>
+          <h3 data-i18n="p7Title">要求彻查并加强地铁安全</h3>
+          <p>Demand justice for Jacky Liang and safer subways.</p>
+        </div>
+        <a class="button sign" target="_blank" rel="noopener noreferrer" href="https://www.change.org/p/demand-justice-for-jacky-liang-and-safer-subways/sfs/facebook/1438423265/2203331" data-i18n="sign">去签名</a>
+      </li>
+
+      <li class="petition">
+        <span class="number">8</span>
+        <div>
+          <h3 data-i18n="p8Title">Everyone Lawyer 联署</h3>
+          <p data-i18n="p8Text">在 everyonelawyer.com 站内搜索「Chinese Lives Matter — Justice for Liang Jie Cai」即可签。</p>
+        </div>
+        <a class="button sign" target="_blank" rel="noopener noreferrer" href="https://everyonelawyer.com/" data-i18n="searchSite">去网站搜索</a>
+      </li>
+    </ol>
+
+    <section class="contact">
+      <h2 data-i18n="contactTitle">也可以直接写信</h2>
+      <p data-i18n="contactText">写给布鲁克林检察官办公室：</p>
+      <a class="button email" href="mailto:DAAction@Brooklynda.org">DAAction@Brooklynda.org</a>
+    </section>
+
+    <footer data-i18n="footer">本页只汇总请愿链接，不募捐；签名本身免费。</footer>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    const translations = {
+      zh: {
+        pageTitle: "为梁杰才发声｜请愿链接汇总",
+        eyebrow: "Justice for Jie Cai Liang",
+        title: "为梁杰才发声",
+        subtitle: "请愿链接汇总",
+        notice: "点开就能签 · 签名免费 · 不要捐款",
+        intro: "12 月 14 日开庭。以下请愿都在征集签名，请帮忙签、帮忙转。",
+        viewPetitions: "查看全部请愿",
+        share: "分享这一页",
+        petitionHeading: "请愿链接",
+        p1Title: "总请愿 ENOUGH IS ENOUGH",
+        p1Text: "彻查种族动机、改革少年司法、举行公开听证。",
+        p2Title: "三名施暴者全部追责",
+        p3Title: "要求独立审查并更换主审法官 Walker",
+        p3Text: "要求对案件处理进行独立审查，并依法更换主审法官。",
+        p4Title: "律师发起：要求撤换或处分 Walker 法官",
+        p4Text: "向纽约州法官行为委员会提出要求。",
+        p5Title: "要求美国司法部（DOJ）介入此案",
+        p5Text: "呼吁联邦司法部门关注并介入。",
+        p6Title: "要求修法",
+        p6Text: "暴力重罪的未成年人按成人起诉。",
+        p7Title: "要求彻查并加强地铁安全",
+        p8Title: "Everyone Lawyer 联署",
+        p8Text: "在 everyonelawyer.com 站内搜索「Chinese Lives Matter — Justice for Liang Jie Cai」即可签。",
+        sign: "去签名",
+        searchSite: "去网站搜索",
+        contactTitle: "也可以直接写信",
+        contactText: "写给布鲁克林检察官办公室：",
+        footer: "本页只汇总请愿链接，不募捐；签名本身免费。",
+        copied: "链接已复制",
+        shareTitle: "为梁杰才发声——请愿链接汇总",
+        shareText: "点开就能签，签名免费，不要捐款。请帮忙签、帮忙转。"
+      },
+      en: {
+        pageTitle: "Speak Up for Jie Cai Liang | Petition Links",
+        eyebrow: "Justice for Jie Cai Liang",
+        title: "Speak Up for Jie Cai Liang",
+        subtitle: "Petition Links",
+        notice: "Tap to sign · Signing is free · Please do not donate",
+        intro: "The court hearing is on December 14. The petitions below are collecting signatures. Please sign and share.",
+        viewPetitions: "View all petitions",
+        share: "Share this page",
+        petitionHeading: "Petition links",
+        p1Title: "Main petition: ENOUGH IS ENOUGH",
+        p1Text: "Investigate possible racial motivation, reform juvenile justice, and hold public hearings.",
+        p2Title: "Hold all three attackers accountable",
+        p3Title: "Request an independent review and a different presiding judge",
+        p3Text: "Ask for an independent review of the case proceedings and reassignment from Judge Walker through the proper legal process.",
+        p4Title: "Attorney-led petition: Remove or discipline Judge Walker",
+        p4Text: "A request to the New York State Commission on Judicial Conduct.",
+        p5Title: "Ask the U.S. Department of Justice (DOJ) to intervene",
+        p5Text: "Call on the federal Department of Justice to get involved in this case.",
+        p6Title: "Change the law",
+        p6Text: "Charge minors as adults for violent felonies.",
+        p7Title: "Demand a full investigation and safer subways",
+        p8Title: "Everyone Lawyer petition",
+        p8Text: "Search “Chinese Lives Matter — Justice for Liang Jie Cai” on everyonelawyer.com to sign.",
+        sign: "Sign",
+        searchSite: "Search the site",
+        contactTitle: "You can also write directly",
+        contactText: "Write to the Brooklyn District Attorney’s Office:",
+        footer: "This page only collects petition links and does not solicit donations. Signing itself is free.",
+        copied: "Link copied",
+        shareTitle: "Speak Up for Jie Cai Liang — Petition Links",
+        shareText: "Tap to sign. Signing is free; please do not donate. Please sign and share."
+      }
+    };
+
+    let currentLang = "zh";
+    const toast = document.getElementById("toast");
+
+    function setLanguage(lang) {
+      currentLang = translations[lang] ? lang : "zh";
+      document.documentElement.lang = currentLang === "zh" ? "zh-CN" : "en";
+      document.title = translations[currentLang].pageTitle;
+      document.querySelectorAll("[data-i18n]").forEach((element) => {
+        const key = element.dataset.i18n;
+        if (translations[currentLang][key]) {
+          element.textContent = translations[currentLang][key];
+        }
+      });
+      document.querySelectorAll("[data-lang-button]").forEach((button) => {
+        button.setAttribute("aria-pressed", String(button.dataset.langButton === currentLang));
+      });
+      try {
+        localStorage.setItem("petition-page-language", currentLang);
+      } catch (_) {}
+      const url = new URL(window.location.href);
+      url.searchParams.set("lang", currentLang);
+      window.history.replaceState({}, "", url);
+    }
+
+    document.querySelectorAll("[data-lang-button]").forEach((button) => {
+      button.addEventListener("click", () => setLanguage(button.dataset.langButton));
+    });
+
+    const initialLang = new URLSearchParams(window.location.search).get("lang")
+      || (() => { try { return localStorage.getItem("petition-page-language"); } catch (_) { return null; } })()
+      || "zh";
+    setLanguage(initialLang);
+
+    document.getElementById("shareButton").addEventListener("click", async () => {
+      const shareData = {
+        title: translations[currentLang].shareTitle,
+        text: translations[currentLang].shareText,
+        url: window.location.href
+      };
+      try {
+        if (navigator.share) {
+          await navigator.share(shareData);
+          return;
+        }
+        await navigator.clipboard.writeText(window.location.href);
+        toast.textContent = translations[currentLang].copied;
+        toast.classList.add("show");
+        window.setTimeout(() => toast.classList.remove("show"), 2200);
+      } catch (_) {}
+    });
+  </script>
+</body>
+</html>
